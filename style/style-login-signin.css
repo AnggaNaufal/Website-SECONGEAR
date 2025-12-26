@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: poppins;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+body {
+  background-color: #eeecec;
+  color: #333;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2b3d4f;
+  padding: 15px 30px;
+  color: white;
+}
+
+header .logo a {
+  color: white;
+  text-decoration: none;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+header nav ul {
+  list-style: none;
+}
+
+header nav ul li {
+  display: inline;
+  margin-left: 25px;
+}
+
+header nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 10px;
+  transition: background-color 0.3s;
+}
+
+header nav ul li a:hover {
+  background-color: #ff5722;
+  border-radius: 5px;
+}
+
+.animation {
+  opacity: 0;
+  animation: fadeIn 0.5s ease-in forwards;
+}
+
+.highlight {
+        color: #ff5722;
+    }
+
+    .highlight2 {
+        font-size: 18px;
+        background-color: #ff5722;
+        padding: 0.5px 5px;
+        border-radius: 7px;
+        color: white;
+    }
+
+.login-container {
+  max-width: 400px;
+  margin: 80px auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2b3d4f;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #ff5722;
+  border: none;
+  color: white;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s;
+}
+
+.login-container button:hover {
+  background-color: #e64a19;
+}
+
+.login-container .register {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.login-container .register a {
+  color: #ff5722;
+  text-decoration: none;
+}
+
+footer {
+  background-color: #2b3d4f;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 211px;
+}
+
+footer p {
+  font-size: 14px;
+}
